@@ -16,7 +16,7 @@
 
         .backpic {
             position: relative;
-            height: 500px;
+            height: 200px;
             background: url(./desert-doom-sand-dunes-dark-background-monochrome-landscape-3440x1440-6409.jpg);
             background-size: cover;
             background-position: center;
@@ -24,12 +24,12 @@
 
         .backpic1 {
             position: absolute;
-            top: 75%;
+            top: 85%;
             left: 50%;
             transform: translate(-50%, -50%);
             
-            width: 70%;
-            height: 80%;
+            width: 80%;
+            height: 90%;
             
             background: url(./baby-groot-4k-hd-superheroes-wallpaper-preview.jpg);
             background-size: cover;
@@ -54,7 +54,7 @@
         }
 
         .topsurish{
-            transform: translateY(-132px);
+            transform: translateY(-10%);
         }
 
         .w-20{
@@ -62,19 +62,47 @@
             height: auto;
         }
 
+        .w-15{
+            width: 15%;
+            height: auto;
+        }
+        
+        .fs-7{
+            font-size: 12px;
+        }
     </style>
 </head>
 <body>
     <div class="backimg text-white">
-        <ul class="d-flex justify-content-end list-unstyled gap-5 px-5 py-4">
-            <li class="hvr-underline-from-center">Главная</li>
-            <li class="hvr-underline-from-center">Наши проекты</li>
-            <li class="hvr-underline-from-center">Услуги</li>
-            <li class="hvr-underline-from-center">Новости</li>
-            <li class="hvr-underline-from-center">Контакты</li>
-        </ul>
+
+        <nav class="navbar navbar-dark pt-2">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav text-center">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Link</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Dropdown</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="#">Disabled</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <hr class="text-white">
+            
         <p class="text-center">Передовая IT студия</p>
-        <h1 class="text-center"><b>Мы создаем легкие решени
+        <h1 class="text-center"><b>Мы создаем легкие решения
             <br>
             сложных задач и проблем
         </b></h1>
@@ -96,7 +124,7 @@
     <br>
     <br>
 
-    <div class="d-flex justify-content-evenly">
+    <div class="d-flex flex-column align-items-center">
         <img src="./display-svgrepo-com.svg" alt="#">
         <div class="text-center">
             <h3>Создание сайтов</h3>
@@ -125,8 +153,8 @@
     
     <br>
 
-    <div class="back p-5 d-flex">
-        <div class="w-50">
+    <div class="back p-5">
+        <div class="">
             <h1>
                 Высокие стандарты
                 <br>
@@ -135,40 +163,40 @@
             <p class="my-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Id ipsa asperiores veniam minus repellendus mollitia similique minima numquam nisi totam eum fugiat voluptatem sequi in illum assumenda odio odit eveniet veritatis, deserunt omnis. Tempore iste tempora ullam error, quasi doloribus officiis quod, eum eveniet voluptatum perferendis iure repellat, accusamus provident?</p>
             <a href="https://www.youtube.com/watch?v=XCyLGBWDeDE&list=RDXCyLGBWDeDE&start_radio=1">Подробнее о компании</a>
         </div>
-        <div class="w-50 d-flex justify-content-center">
-            <img class="rounded-5 w-50" src="./pexels-sulimansallehi-1704488.jpg" alt="#">
+        <br>
+        <div class="d-flex justify-content-center">
+            <img class="rounded-5 w-100" src="./pexels-sulimansallehi-1704488.jpg" alt="#">
         </div>
     </div>
 
     <div class="p-5 bgback">
-        <div class="d-flex  justify-content-between text-white">
+        <div class="text-white text-center">
             <h1>Наши работы, на которых мы специализируемся</h1>
             <div class="text-center">
-                <span class="hvr-fade rounded-pill p-2">Все услуги</span>
+                <span class="hvr-fade rounded-pill p-2 border border-3 border-info">Все услуги</span>
             </div>
-        </div>
-        <br>
+        </div>  
         <br>
         <br>
         <br>
         <br>
     </div>
 
-    <div class="d-flex justify-content-between topsurish">
-        <div class="text-center">
-            <img class="rounded-3 w-50" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
+    <div class="d-flex flex-column justify-content-center topsurish">   
+        <div class="text-center m-3">
+            <img class="rounded-3 w-75" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
             <h4><span class="text-primary">01.</span> Исследование и упаковка</h4>
             <p class="abs mx-auto text-secondary">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
             <a href="#">Подробнее</a>
         </div>
-        <div class="text-center">
-            <img class="rounded-3 w-50" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
+        <div class="text-center m-3">
+            <img class="rounded-3 w-75" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
             <h4><span class="text-primary">02.</span> Исследование и упаковка</h4>
             <p class="abs mx-auto text-secondary">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
             <a href="#">Подробнее</a>
         </div>
-        <div class="text-center">
-            <img class="rounded-3 w-50" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
+        <div class="text-center m-3">
+            <img class="rounded-3 w-75" src="./depositphotos_54081723-stock-photo-beautiful-nature-landscape.jpg" alt="#">
             <h4><span class="text-primary">03.</span> Исследование и упаковка</h4>
             <p class="abs mx-auto text-secondary">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
             <a href="#">Подробнее</a>
@@ -176,97 +204,95 @@
     </div>
     <div class="back p-3">
         <h1 class="text-center">Наши проекты</h1>
-        <p class="text-center">
+        <p class="text-center text-secondary">
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore sit vitae
             <br>
             qui commodi consequuntur. Quos assumenda quod fugit explicabo sed?
         </p>
         <br>
-        <div class="d-flex justify-content-between">
-            <div class="w-20">
+        <div class="row">
+            <div class="w-50 col-6 py-2">
                 <img class="rounded-3 img-fluid" src="./photo-1515879218367-8466d910aaa4.avif" alt="#">
             </div>
-            <div class="w-20">
+            <div class="w-50 col-6 py-2">
                 <img class="rounded-3 img-fluid" src="./photo-1515879218367-8466d910aaa4.avif" alt="#">
             </div>
-            <div class="w-20">
+            <div class="w-50 col-6 py-2">
                 <img class="rounded-3 img-fluid" src="./photo-1515879218367-8466d910aaa4.avif" alt="#">
             </div>
-            <div class="w-20">
+            <div class="w-50 col-6 py-2">
                 <img class="rounded-3 img-fluid" src="./photo-1515879218367-8466d910aaa4.avif" alt="#">
             </div>
         </div>
-        <br>
         <br>
         <div class="text-center">
             <span class="hvr-fade rounded-pill p-2 border border-3 border-info">Все проекты</span>
         </div>
     </div>
-    <div class="backpic text-center p-3">
-        <h1 class="text-white">Видео о нашей работе</h1>
-        <span class="text-white">Просто посмотрите как мы работаем</span>
-        
+    <div class="backpic text-center p-2">
+        <h2 class="text-white">Видео о нашей работе</h2>
+        <span class="text-white fs-7">Просто посмотрите как мы работаем</span>
         <div class="backpic1">
-            <div class="play-btn border border-white rounded-pill p-3 position-absolute top-50 start-50 d-flex justify-content-center align-items-center">
-                <img src="./play-circle-svgrepo-com (1).svg" alt="#"><h2 class="text-white">Смотреть видео</h2>
+            <div class="play-btn border border-white rounded-pill p-1 position-absolute top-50 start-50 d-flex justify-content-center align-items-center">
+                <img class="w-15" src="./play-circle-svgrepo-com (1).svg" alt="#"><h6 class="text-white m-0 fs-7">Смотреть видео</h6>
             </div>
         </div>
     </div>
 
     <br>
     <br>
-    <br>
     <hr>
 
-    <div class="text-center my-5">
+    <div class="text-center py-4 px-1">
         <h3 class="my-2">Подпишитесь на нашу рассылку</h3>
-        <h3 class="text-secondary my-3">Полезные статьи, акции, новости - получите все это сейчас!</h3>
+        <h6 class="text-secondary my-3">Полезные статьи, акции, новости - получите все это сейчас!</h6>
         <div class="d-flex align-items-center justify-content-center my-3">
-            <input class="rounded-start-5 border border-2 border-black px-3 py-2" placeholder="Ваш e-mail" type="email">
-            <button class="rounded-end-5  border border-2 border-black text-white bg-primary px-3 py-2">Подписаться</button>
+            <input class="rounded-start-5 border border-2 border-black px-2" placeholder="Ваш e-mail" type="email">
+            <button class="rounded-end-5  border border-2 border-black text-white bg-primary px-2">Подписаться</button>
         </div>
         <p class="text-secondary my-3">Мы не шлем спам, и не передаем никому ваши данные</p>
     </div>
 
-    <div class="row mx-0 py-5 back">
-        <div class="col-3 d-grid gap-0">
-            <h4>Контактная информация</h4>
-            <i class="fa-solid fa-envelope text-secondary fs-6 text-nowrap"> test@test.ru</i>
+    <div class="p-4 d-grid gap-4 back">
+        <div class="">
+            <h5>Контактная информация</h5>
+            <i class="fa-solid fa-envelope text-secondary fs-7 text-nowrap"> test@test.ru</i>
             <br>
-            <i class="fa-solid fa-phone text-secondary fs-6 text-nowrap"> +8 777 555 66 99</i>
+            <i class="fa-solid fa-phone text-secondary fs-7 text-nowrap"> +8 777 555 66 99</i>
             <br>
-            <i class="fa-solid fa-location-dot text-secondary fs-5 text-nowrap"> Москва, Бульвар Ленина 33</i>
+            <i class="fa-solid fa-location-dot text-secondary fs-6 text-nowrap"> Москва, Бульвар Ленина 33</i>
         </div>
-        <div class="col-3 d-grid gap-0">
-            <h4>Основные ссылки</h4>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Главная</i>
+        <div class="">
+            <h5>Основные ссылки</h5>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Главная</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Наши проекты</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Наши проекты</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Наши услуги</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Наши услуги</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Контакты</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Контакты</i>
         </div>
-        <div class="col-3 d-grid gap-0">
-            <h4>Наши проекты</h4>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Роснано</i>
+        <div class="">
+            <h5>Наши проекты</h5>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Роснано</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Сколково</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Сколково</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> Проект "Восток"</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Проект "Восток"</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-5 text-nowrap"> ТЭЦ Калининграда</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> ТЭЦ Калининграда</i>
         </div>
-        <div class="col-3 d-grid gap-0">
-            <h4>Социальные сети</h4>
-            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> VK.com</i>
+        <div class="">
+            <h5>Социальные сети</h5>
+            <i class="fa-solid fa-angle-right text-secondary fs-7 text-nowrap"> VK.com</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Instagram</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-7 text-nowrap"> Instagram</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Facebook</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-7 text-nowrap"> Facebook</i>
             <br>
-            <i class="fa-solid fa-angle-right text-secondary fs-6 text-nowrap"> Twitter</i>
+            <i class="fa-solid fa-angle-right text-secondary fs-7 text-nowrap"> Twitter</i>
         </div>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
